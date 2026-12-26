@@ -5,14 +5,15 @@
 # .
 # SPDX-FileCopyrightText: 2013 Nik Kalach <nik.kalach@inbox.ru>
 # SPDX-FileCopyrightText: 2019, 2021 Giovanni Sora <g.sora@tiscali.it>
+# Giovanni Sora <giogio@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_15924\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2021-04-14 21:27+0000\n"
-"Last-Translator: Giovanni Sora <g.sora@tiscali.it>\n"
+"PO-Revision-Date: 2026-12-26 23:31+0000\n"
+"Last-Translator: Giovanni Sora <giogio@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Interlingua <https://hosted.weblate.org/projects/iso-codes/"
 "iso-15924/ia/>\n"
 "Language: ia\n"
@@ -20,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.6-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Name for Adlm
 msgid "Adlam"
@@ -35,7 +36,6 @@ msgid "Caucasian Albanian"
 msgstr "albanese caucasian"
 
 #. Name for Ahom
-#, fuzzy
 msgid "Ahom, Tai Ahom"
 msgstr "Ahom, Tai Ahom"
 
@@ -76,17 +76,14 @@ msgid "Batak"
 msgstr "batak"
 
 #. Name for Beng
-#, fuzzy
-#| msgid "Bengali"
 msgid "Bengali (Bangla)"
-msgstr "bengali"
+msgstr "Bengali"
 
 #. Name for Berf
 msgid "Beria Erfe"
-msgstr ""
+msgstr "Beria Erfe"
 
 #. Name for Bhks
-#, fuzzy
 msgid "Bhaiksuki"
 msgstr "Bhaiksuki"
 
@@ -136,11 +133,11 @@ msgstr "cherokee"
 
 #. Name for Chis
 msgid "Chisoi"
-msgstr ""
+msgstr "Chisoi"
 
 #. Name for Chrs
 msgid "Chorasmian"
-msgstr ""
+msgstr "Chorasmian"
 
 #. Name for Cirt
 msgid "Cirth"
@@ -151,14 +148,12 @@ msgid "Coptic"
 msgstr "copto"
 
 #. Name for Cpmn
-#, fuzzy
-#| msgid "Cypriot"
 msgid "Cypro-Minoan"
-msgstr "syllabario cypriota"
+msgstr "Cypro-Minoan"
 
 #. Name for Cprt
 msgid "Cypriot syllabary"
-msgstr ""
+msgstr "Syllabario de Cypre"
 
 #. Name for Cyrl
 msgid "Cyrillic"
@@ -174,11 +169,11 @@ msgstr "devanagari"
 
 #. Name for Diak
 msgid "Dives Akuru"
-msgstr ""
+msgstr "Dives Akuru"
 
 #. Name for Dogr
 msgid "Dogra"
-msgstr ""
+msgstr "Dogra"
 
 #. Name for Dsrt
 msgid "Deseret (Mormon)"
@@ -206,7 +201,7 @@ msgstr "elbasan"
 
 #. Name for Elym
 msgid "Elymaic"
-msgstr ""
+msgstr "Elymaic"
 
 #. Name for Ethi
 msgid "Ethiopic (Geʻez)"
@@ -214,17 +209,15 @@ msgstr "ethiope (geʻez)"
 
 #. Name for Gara
 msgid "Garay"
-msgstr ""
+msgstr "Garay"
 
 #. Name for Geok
 msgid "Khutsuri (Asomtavruli and Nuskhuri)"
 msgstr "khutsuri (asomtavruli e nuskhuri)"
 
 #. Name for Geor
-#, fuzzy
-#| msgid "Georgian (Mkhedruli)"
 msgid "Georgian (Mkhedruli and Mtavruli)"
-msgstr "georgiano (mkhedruli)"
+msgstr "Georgiano (Mkhedruli e Mtavruli)"
 
 #. Name for Glag
 msgid "Glagolitic"
@@ -232,11 +225,11 @@ msgstr "glagolitico"
 
 #. Name for Gong
 msgid "Gunjala Gondi"
-msgstr ""
+msgstr "Gunjala Gondi"
 
 #. Name for Gonm
 msgid "Masaram Gondi"
-msgstr ""
+msgstr "Masaram Gondi"
 
 #. Name for Goth
 msgid "Gothic"
@@ -256,7 +249,7 @@ msgstr "gujarati"
 
 #. Name for Gukh
 msgid "Gurung Khema"
-msgstr ""
+msgstr "Gurung Khema"
 
 #. Name for Guru
 msgid "Gurmukhi"
@@ -287,7 +280,6 @@ msgid "Han (Traditional variant)"
 msgstr "han (variante traditional)"
 
 #. Name for Hatr
-#, fuzzy
 msgid "Hatran"
 msgstr "Hatran"
 
@@ -309,11 +301,11 @@ msgstr "pahawh hmong"
 
 #. Name for Hmnp
 msgid "Nyiakeng Puachue Hmong"
-msgstr ""
+msgstr "Nyiakeng Puachue Hmong"
 
 #. Name for Hntl
 msgid "Han (Traditional variant) with Latin (alias for Hant + Latn)"
-msgstr ""
+msgstr "Han (Variante Traditional) con Latin (alias pro Hant + Latn)"
 
 #. Name for Hrkt
 msgid "Japanese syllabaries (alias for Hiragana + Katakana)"
@@ -357,7 +349,7 @@ msgstr "katakana"
 
 #. Name for Kawi
 msgid "Kawi"
-msgstr ""
+msgstr "Kawi"
 
 #. Name for Khar
 msgid "Kharoshthi"
@@ -393,20 +385,17 @@ msgstr "Kpelle"
 
 #. Name for Krai
 msgid "Kirat Rai"
-msgstr ""
+msgstr "Kirat Rai"
 
 #. Name for Kthi
-#, fuzzy
 msgid "Kaithi"
 msgstr "Kaithi"
 
 #. Name for Lana
-#, fuzzy
 msgid "Tai Tham (Lanna)"
 msgstr "Tai Tham (Lanna)"
 
 #. Name for Laoo
-#, fuzzy
 msgid "Lao"
 msgstr "Lao"
 
@@ -423,37 +412,30 @@ msgid "Latin"
 msgstr "Latino"
 
 #. Name for Leke
-#, fuzzy
 msgid "Leke"
 msgstr "Leke"
 
 #. Name for Lepc
-#, fuzzy
 msgid "Lepcha (Róng)"
 msgstr "Lepcha (Róng)"
 
 #. Name for Limb
-#, fuzzy
 msgid "Limbu"
 msgstr "Limbu"
 
 #. Name for Lina
-#, fuzzy
 msgid "Linear A"
 msgstr "Linear A"
 
 #. Name for Linb
-#, fuzzy
 msgid "Linear B"
 msgstr "Linear B"
 
 #. Name for Lisu
-#, fuzzy
 msgid "Lisu (Fraser)"
 msgstr "Lisu (Fraser)"
 
 #. Name for Loma
-#, fuzzy
 msgid "Loma"
 msgstr "Loma"
 
@@ -466,13 +448,12 @@ msgid "Lydian"
 msgstr "Lydio"
 
 #. Name for Mahj
-#, fuzzy
 msgid "Mahajani"
 msgstr "Mahajani"
 
 #. Name for Maka
 msgid "Makasar"
-msgstr ""
+msgstr "Makasar"
 
 #. Name for Mand
 msgid "Mandaic, Mandaean"
@@ -483,8 +464,6 @@ msgid "Manichaean"
 msgstr "Manicheo"
 
 #. Name for Marc
-#, fuzzy
-#| msgid "Jurchen"
 msgid "Marchen"
 msgstr "Marchen"
 
@@ -494,10 +473,9 @@ msgstr "Hieroglyphico mayan"
 
 #. Name for Medf
 msgid "Medefaidrin (Oberi Okaime, Oberi Ɔkaimɛ)"
-msgstr ""
+msgstr "Medefaidrin (Oberi Okaime, Oberi Ɔkaimɛ)"
 
 #. Name for Mend
-#, fuzzy
 msgid "Mende Kikakui"
 msgstr "Mende Kikakui"
 
@@ -510,12 +488,10 @@ msgid "Meroitic Hieroglyphs"
 msgstr "Hieroglyphico Meroitic"
 
 #. Name for Mlym
-#, fuzzy
 msgid "Malayalam"
 msgstr "Malayalam"
 
 #. Name for Modi
-#, fuzzy
 msgid "Modi, Moḍī"
 msgstr "Modi, Moḍī"
 
@@ -528,17 +504,14 @@ msgid "Moon (Moon code, Moon script, Moon type)"
 msgstr "Moon (codice Moon , scriptura Moon , typo Moon)"
 
 #. Name for Mroo
-#, fuzzy
 msgid "Mro, Mru"
 msgstr "Mro, Mru"
 
 #. Name for Mtei
-#, fuzzy
 msgid "Meitei Mayek (Meithei, Meetei)"
 msgstr "Meitei Mayek (Meithei, Meetei)"
 
 #. Name for Mult
-#, fuzzy
 msgid "Multani"
 msgstr "Multani"
 
@@ -548,11 +521,11 @@ msgstr "Myanmar (Birmano)"
 
 #. Name for Nagm
 msgid "Nag Mundari"
-msgstr ""
+msgstr "Nag Mundari"
 
 #. Name for Nand
 msgid "Nandinagari"
-msgstr ""
+msgstr "Nandinagari"
 
 #. Name for Narb
 msgid "Old North Arabian (Ancient North Arabian)"
@@ -563,42 +536,36 @@ msgid "Nabataean"
 msgstr "Nabatean"
 
 #. Name for Newa
-#, fuzzy
 msgid "Newa, Newar, Newari, Nepāla lipi"
 msgstr "Newa, Newar, Newari, Nepāla lipi"
 
 #. Name for Nkdb
 msgid "Naxi Dongba (na²¹ɕi³³ to³³ba²¹, Nakhi Tomba)"
-msgstr ""
+msgstr "Naxi Dongba (na²¹ɕi³³ to³³ba²¹, Nakhi Tomba)"
 
 #. Name for Nkgb
-#, fuzzy
 msgid "Naxi Geba (na²¹ɕi³³ gʌ²¹ba²¹, 'Na-'Khi ²Ggŏ-¹baw, Nakhi Geba)"
 msgstr "Nakhi Geba ('Na-'Khi ²Ggŏ-¹baw, Naxi Geba)"
 
 #. Name for Nkoo
-#, fuzzy
 msgid "N’Ko"
 msgstr "N’Ko"
 
 #. Name for Nshu
-#, fuzzy
 msgid "Nüshu"
 msgstr "Nüshu"
 
 #. Name for Ogam
-#, fuzzy
 msgid "Ogham"
 msgstr "Ogham"
 
 #. Name for Olck
-#, fuzzy
 msgid "Ol Chiki (Ol Cemet’, Ol, Santali)"
 msgstr "Ol Chiki (Ol Cemet’, Ol, Santali)"
 
 #. Name for Onao
 msgid "Ol Onal"
-msgstr ""
+msgstr "Ol Onal"
 
 #. Name for Orkh
 msgid "Old Turkic, Orkhon Runic"
@@ -606,45 +573,41 @@ msgstr "VetereTurkic, Orkhon Runic"
 
 #. Name for Orya
 msgid "Oriya (Odia)"
-msgstr ""
+msgstr "Oriya (Odia)"
 
 #. Name for Osge
-#, fuzzy
 msgid "Osage"
 msgstr "Osage"
 
 #. Name for Osma
-#, fuzzy
 msgid "Osmanya"
 msgstr "Osmanya"
 
 #. Name for Ougr
 msgid "Old Uyghur"
-msgstr ""
+msgstr "Vetere Uyghur"
 
 #. Name for Palm
 msgid "Palmyrene"
 msgstr "Palmyraniano"
 
 #. Name for Pauc
-#, fuzzy
 msgid "Pau Cin Hau"
 msgstr "Pau Cin Hau"
 
 #. Name for Pcun
 msgid "Proto-Cuneiform"
-msgstr ""
+msgstr "Proto-Cuneiform"
 
 #. Name for Pelm
 msgid "Proto-Elamite"
-msgstr ""
+msgstr "Proto-Elamite"
 
 #. Name for Perm
 msgid "Old Permic"
 msgstr "Ancian Permico"
 
 #. Name for Phag
-#, fuzzy
 msgid "Phags-pa"
 msgstr "Phags-pa"
 
@@ -665,12 +628,10 @@ msgid "Phoenician"
 msgstr "Phenicio"
 
 #. Name for Piqd
-#, fuzzy
 msgid "Klingon (KLI pIqaD)"
 msgstr "Klingon (KLI pIqaD)"
 
 #. Name for Plrd
-#, fuzzy
 msgid "Miao (Pollard)"
 msgstr "Miao (Pollard)"
 
@@ -680,7 +641,7 @@ msgstr "Partho de inscriptiones"
 
 #. Name for Psin
 msgid "Proto-Sinaitic"
-msgstr ""
+msgstr "Proto-Sinaitic"
 
 #. Name for Qaaa
 msgid "Reserved for private use (start)"
@@ -692,19 +653,17 @@ msgstr "Reservate pro uso private (fin)"
 
 #. Name for Ranj
 msgid "Ranjana"
-msgstr ""
+msgstr "Ranjana"
 
 #. Name for Rjng
-#, fuzzy
 msgid "Rejang (Redjang, Kaganga)"
 msgstr "Rejang (Redjang, Kaganga)"
 
 #. Name for Rohg
 msgid "Hanifi Rohingya"
-msgstr ""
+msgstr "Hanifi Rohingya"
 
 #. Name for Roro
-#, fuzzy
 msgid "Rongorongo"
 msgstr "Rongorongo"
 
@@ -717,7 +676,6 @@ msgid "Samaritan"
 msgstr "Samaritano"
 
 #. Name for Sara
-#, fuzzy
 msgid "Sarati"
 msgstr "Sarati"
 
@@ -726,13 +684,12 @@ msgid "Old South Arabian"
 msgstr "Ancian Arabe del Sud"
 
 #. Name for Saur
-#, fuzzy
 msgid "Saurashtra"
 msgstr "Saurashtra"
 
 #. Name for Seal
 msgid "(Small) Seal"
-msgstr ""
+msgstr "(Parve) Seal"
 
 #. Name for Sgnw
 msgid "SignWriting"
@@ -743,62 +700,52 @@ msgid "Shavian (Shaw)"
 msgstr "Shaviano (Shaw)"
 
 #. Name for Shrd
-#, fuzzy
 msgid "Sharada, Śāradā"
 msgstr "Sharada, Śāradā"
 
 #. Name for Shui
 msgid "Shuishu"
-msgstr ""
+msgstr "Shuishu"
 
 #. Name for Sidd
-#, fuzzy
 msgid "Siddham, Siddhaṃ, Siddhamātṛkā"
 msgstr "Siddham, Siddhaṃ, Siddhamātṛkā"
 
 #. Name for Sidt
 msgid "Sidetic"
-msgstr ""
+msgstr "Sidetic"
 
 #. Name for Sind
-#, fuzzy
 msgid "Khudawadi, Sindhi"
 msgstr "Khudawadi, Sindhi"
 
 #. Name for Sinh
-#, fuzzy
 msgid "Sinhala"
 msgstr "Sinhala"
 
 #. Name for Sogd
-#, fuzzy
-#| msgid "Lydian"
 msgid "Sogdian"
-msgstr "Lydio"
+msgstr "Sogdian"
 
 #. Name for Sogo
-#, fuzzy
-#| msgid "Old South Arabian"
 msgid "Old Sogdian"
-msgstr "Ancian Arabe del Sud"
+msgstr "Ancian Sogdian"
 
 #. Name for Sora
-#, fuzzy
 msgid "Sora Sompeng"
 msgstr "Sora Sompeng"
 
 #. Name for Soyo
 msgid "Soyombo"
-msgstr ""
+msgstr "Soyombo"
 
 #. Name for Sund
-#, fuzzy
 msgid "Sundanese"
 msgstr "Sundanese"
 
 #. Name for Sunu
 msgid "Sunuwar"
-msgstr ""
+msgstr "Sunuwar"
 
 #. Name for Sylo
 msgid "Syloti Nagri"
@@ -849,10 +796,8 @@ msgid "Tai Viet"
 msgstr "tai viet"
 
 #. Name for Tayo
-#, fuzzy
-#| msgid "Tai Le"
 msgid "Tai Yo"
-msgstr "tai le"
+msgstr "Tai Yo"
 
 #. Name for Telu
 msgid "Telugu"
@@ -887,26 +832,24 @@ msgid "Tirhuta"
 msgstr "tirhuta"
 
 #. Name for Tnsa
-#, fuzzy
-#| msgid "Tangut"
 msgid "Tangsa"
-msgstr "tangut"
+msgstr "Tangsa"
 
 #. Name for Todr
 msgid "Todhri"
-msgstr ""
+msgstr "Todhri"
 
 #. Name for Tols
 msgid "Tolong Siki"
-msgstr ""
+msgstr "Tolong Siki"
 
 #. Name for Toto
 msgid "Toto"
-msgstr ""
+msgstr "Toto"
 
 #. Name for Tutg
 msgid "Tulu-Tigalari"
-msgstr ""
+msgstr "Tulu-Tigalari"
 
 #. Name for Ugar
 msgid "Ugaritic"
@@ -922,7 +865,7 @@ msgstr "parola visibile"
 
 #. Name for Vith
 msgid "Vithkuqi"
-msgstr ""
+msgstr "Vithkuqi"
 
 #. Name for Wara
 msgid "Warang Citi (Varang Kshiti)"
@@ -930,7 +873,7 @@ msgstr "warang citi"
 
 #. Name for Wcho
 msgid "Wancho"
-msgstr ""
+msgstr "Wancho"
 
 #. Name for Wole
 msgid "Woleai"
@@ -946,7 +889,7 @@ msgstr "cuneiformas sumer-akkadian"
 
 #. Name for Yezi
 msgid "Yezidi"
-msgstr ""
+msgstr "Yezidi"
 
 #. Name for Yiii
 msgid "Yi"
@@ -957,6 +900,8 @@ msgid ""
 "Zanabazar Square (Zanabazarin Dörböljin Useg, Xewtee Dörböljin Bicig, "
 "Horizontal Square Script)"
 msgstr ""
+"Zanabazar Quadrate (Zanabazarin Dörböljin Useg, Xewtee Dörböljin Bicig, "
+"Script Horizontal Quadrate)"
 
 #. Name for Zinh
 msgid "Code for inherited script"
