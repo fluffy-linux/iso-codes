@@ -7,14 +7,15 @@
 # SPDX-FileCopyrightText: 2013 Nik Kalach <nik.kalach@inbox.ru>
 # SPDX-FileCopyrightText: 2019 Giovanni Sora <g.sora@tiscali.it>
 # SPDX-FileCopyrightText: 2024 Chris Leonard <cjlhomeaddress@gmail.com>
+# Chris Leonard <cjl@users.noreply.hosted.weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: iso_3166-1\n"
 "Report-Msgid-Bugs-To: https://salsa.debian.org/iso-codes-team/iso-codes/"
 "issues\n"
 "POT-Creation-Date: 2025-11-18 11:09+0100\n"
-"PO-Revision-Date: 2024-01-03 01:08+0000\n"
-"Last-Translator: Chris Leonard <cjlhomeaddress@gmail.com>\n"
+"PO-Revision-Date: 2026-12-26 23:31+0000\n"
+"Last-Translator: Chris Leonard <cjl@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Interlingua <https://hosted.weblate.org/projects/iso-codes/"
 "iso-3166-1/ia/>\n"
 "Language: ia\n"
@@ -22,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.4-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. Name for ABW
 msgid "Aruba"
@@ -174,7 +175,7 @@ msgstr "Republica de Bulgaria"
 
 #. Name for BHR
 msgid "Bahrain"
-msgstr "Bahrein"
+msgstr "Bahrain"
 
 #. Official name for BHR
 msgid "Kingdom of Bahrain"
